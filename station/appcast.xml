@@ -3,12 +3,12 @@
   <channel>
     <title>Ghostlight Station</title>
     <item>
-      <title>0.1.17</title>
-      <pubDate>Sat, 05 Dec 2026 10:17:17 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+      <title>0.1.19</title>
+      <pubDate>Sat, 26 Dec 2026 11:41:54 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ghostlight-xr/builds/releases/download/station-0.1.17/Ghostlight-Station.zip" type="application/octet-stream" sparkle:edSignature="OW6ssYgFtAw6iVXoARKBAXDPb7jdIN/B51Syh/7KGuPK9uBZKo6iOG6SvBvsiIiQU4O/fgSSXEgctoIkfhGDDg==" length="2891083"/>
+      <enclosure url="https://github.com/ghostlight-xr/builds/releases/download/station-0.1.19/Ghostlight-Station.zip" type="application/octet-stream" sparkle:edSignature="7qiaipHVngKyJqu2OV4oE15DuV+zdrFKfIwJ8IMWP96QEWfSuHXYp0hx4FFzGxdKFshW7m6CalsIEI+39sOQBA==" length="2891055"/>
     </item>
   </channel>
 </rss>
